@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../assect/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="../assect/icon/all-css/all.css">
+    <link rel="stylesheet" href="./output.css">
+</head>
+<body>
+     <!-- =================
+     Header
+     ====================-->
+    <header>
+        <div class="flex justify-between h-10 border-b-1 border-gray-400">
+         <div class="flex">
+             <div class="flex flex-col items-center justify-center border-r-1 group relative border-gray-400 w-28 gap-3 text-gray-500">
+             <div class="flex gap-1 items-center justify-center">
+                 <button>EN</button>
+                 <i class="fa-solid fa-magnifying-glass"></i>
+             </div>
+             <div class="hidden group-hover:block absolute mt-32" id="lang">
+                 <ul class="list-none border-1 p-1 rounded-md bg-white">
+                     <li>EN</li>
+                     <li>BN</li>
+                     <li>AB</li>
+                 </ul>
+             </div>
+             </div>
+             <div class="flex group items-center justify-center border-r-1f border-gray-400 w-24 gap-1 text-gray-500">
+                 <div class="">
+                 <button>USD</button>
+                 <i class="fa-solid fa-caret-down"></i>
+                 </div>
+                 <div class="hidden group-hover:block absolute mt-32 bg-white" id="lang">
+                     <ul class="list-none border-1 p-1 rounded-md bg-amber-100">
+                         <li class="">USD</li>
+                         <li>EURO</li>
+                         <li>BDT</li>
+                     </ul>
+                 </div>
+     
+             </div>
+             <div class="flex items-center justify-center border-r-1 border-gray-400 w-24 gap-1 text-gray-500">
+                 <i class="fa-solid fa-magnifying-glass"></i>
+             </div>
+         </div>
+     
+         <div class="hidden sm:flex">
+             <div class="flex gap-1 text-gray-500 border-l-1 border-gray-400 justify-center items-center w-28">
+                 +0785506329
+             </div>
+             <div class="flex gap-1 text-gray-500 border-l-1 border-gray-400 justify-center items-center w-24">
+                 <p>Sign In</p>
+             </div>
+             <div class="flex gap-1 text-gray-500 border-l-1 border-gray-400 justify-center items-center w-24">
+                 <p>Register</p>
+             </div>
+         </div>
+     </div>
+     <nav>
+         <div class="flex lg:justify-between items-center w-9/10 mx-auto pt-8 pb-8 relative">
+            
+             <div class="w-3/5 flex items-center justify-between gap-10">
+               <div id="menuToggle" class="border-red-700 border-2 p-2 rounded-md lg:hidden cursor-pointer">
+                 <i class="fa-solid fa-bars text-red-700 text-3xl"></i>
+               </div>
+           
+               <p class="flex gap-1">
+                 <span class="font-bold text-xl">LIST</span>
+                 <span class="font-bold text-xl text-red-700">RACE</span>
+               </p>
+             </div>
+           
+             <ul id="menuContent" class="hidden flex-col absolute top-full w-full gap-8 lg:static lg:justify-end lg:flex lg:flex-row">
+                 <a href=""><li class="hover:text-red-700 ">HOME</li></a>
+                 <a href=""><li class="hover:text-red-700">HOW IT WORKS</li></a>
+                 <a href=""><li class="hover:text-red-700">EXPLORE</li></a>
+                 <a href=""><li class="hover:text-red-700">REVIEW</li></a>
+                 <a href=""><li class="hover:text-red-700">BLOG</li></a>
+                 <a href=""><li class="hover:text-red-700">CONTACT</li></a>
+               </ul>
+     </div>     
+     </nav>
+    </header>
+     <!-- =================
+     Hero
+     ====================-->
+     <div class="bg-[url(../assect/images/welcome-hero/banner.jpg)] bg-cover bg-center pt-40 pb-80 bg-gray-500 bg-blend-multiply">
+        <div class="flex gap-9 flex-col ">
+            <div class="text-5xl font-bold text-white font-myfont text-center">
+                <h1>best place to find and explore <br> that all you need</h1>
+            </div>
+            <div class="text-amber-50 text-2xl text-center">
+                <p>Find Best Place, Restaurant, Hotel, Real State and many more think in just One click</p>
+            </div>
+            <div class="flex justify-between items-center gap-7 flex-col lg:flex-row lg:w-9/10 m-auto">
+                <div class="rounded-md flex  justify-between flex-col md:flex-row gap-14 md:gap-0  w-3/3 lg:bg-amber-50"> 
+                    <form action="" class="p-5 gap-3 bg-white flex items-center grow justify-evenly">
+                        <label for="">WHAT?</label>
+                        <input type="text" placeholder="EX,PLACE,LOCATION,FOOD,AUTOMOBIlE" class="border-0 focus:outline-none">
+                        <i class="fa-solid fa-list-ul"></i>
+                    </form>
+                    <form action="" class="p-5 gap-3 flex items-center bg-white grow justify-evenly">
+                        <label for="">LOCATION</label>
+                        <input type="text" placeholder="EX,LONDON,NERWORK" class="focus:outline-none">
+                        <i class="fa-solid fa-location-crosshairs"></i>
+                    </form>
+                </div>
+                <div class="bg-red-600 flex items-center justify-center rounded-md ">
+                    <div class="flex items-center gap-2 justify-center p-5">
+                        <button>search</button>
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </div>
+    <!-- =================
+     Sites
+    ====================-->
+     <div class="sites w-9/10 m-auto grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5  gap-9  md:flex-row flex-wrap justify-center relative top-[-90px]">
+
+        <div class="shadoow shadow-md shadow-gray-400 bg-white flex flex-col justify-center items-center hover:bg-red-500 hover:text-amber-100 text-gray-400 p-16 md:py-8 gap-5 md:px-5 text-xl rounded-md ">
+            <i class="fa-solid fa-house-tsunami text-5xl text-gray-600"></i>
+            <b class="text-gray-600">resturant</b>
+            <p>150 listing</p>
+        </div>
+
+        <div class="shadoow shadow-md shadow-gray-400 bg-white flex flex-col justify-center items-center hover:bg-red-500 hover:text-amber-100 text-gray-400 p-16 md:py-8 gap-5 md:px-5 text-xl rounded-md ">
+            <i class="fa-solid fa-map-location text-5xl text-gray-600"></i>
+            <b class="text-gray-600">destination</b>
+            <p>250 listing</p>
+        </div>
+
+        <div class="shadoow shadow-md shadow-gray-400 bg-white flex flex-col justify-center items-center hover:bg-red-500 hover:text-amber-100 text-gray-400 p-16 md:py-8 gap-5 md:px-5 text-xl rounded-md ">
+            <i class="fa-solid fa-building text-5xl text-gray-600"></i>
+            <b class="text-gray-600">apartment</b>
+            <p>180 listing</p>
+        </div>
+
+        <div class="shadoow shadow-md shadow-gray-400 bg-white flex flex-col justify-center items-center hover:bg-red-500 hover:text-amber-100 text-gray-400 p-16 md:py-8 gap-5 md:px-5 text-xl rounded-md ">
+            <i class="fa-solid fa-user-injured text-5xl text-gray-600"></i>
+            <b class="text-gray-600">health care</b>
+            <p>200 listing</p>
+        </div>
+
+        <div class="shadoow shadow-md shadow-gray-400 bg-white flex flex-col justify-center items-center hover:bg-red-500 hover:text-amber-100 text-gray-400 p-16 md:py-8 gap-5 md:px-5 text-xl rounded-md ">
+            <i class="fa-solid fa-car-side text-5xl text-gray-600"></i>
+            <b class="text-gray-600">transparent</b>
+            <p>350 listing</p>
+        </div>
+    </div>
+    <!-- =================
+    Info
+    ====================-->
+    <div class="mb-40">
+        <div class="w-9/10 m-auto flex flex-col justify-center">
+            <div class="flex flex-col justify-center gap-3 items-center my-14">
+                <h1 class="text-gray-600 text-3xl font-bold">how it works</h1>
+                <p class="text-gray-500">Learn More about how our website works</p>
+            </div>
+
+            <div class="grid gap-10 justify-center sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+                <div class="group hover:bg-red-500 flex flex-col  items-center gap-6 p-14 text-center shadow-[0_0_20px_rgba(0,0,0,0.2)] rounded-sm">
+                    <i class="fa-solid fa-lightbulb p-4 rounded-full bg-gray-300 group-hover:bg-white"></i>
+                    <h3 class="group-hover:text-white">choose what to do</h3>
+                    <p class="group-hover:text-white">Lorem ipsum dolor sit amet, consecte adipisicing elit, sed do eiusmod tempor incididunt ut laboremagna aliqua.</p>
+                    <button class="group-hover:text-red-500 group-hover:bg-amber-50 p-2 rounded-sm border-gray-400 border">Read More</button>
+                </div>
+    
+                <div class="flex flex-col items-center justify-center p-10 gap-6 group hover:bg-red-500 text-center shadow-[0_0_20px_rgba(0,0,0,0.2)] rounded-sm">
+                    <i class="fa-solid fa-car-side bg-gray-300 rounded-full p-4 group-hover:bg-white"></i>
+                    <h3 class="group-hover:text-white">find what you want</h3>
+                    <p class="group-hover:text-white">Lorem ipsum dolor sit amet, consecte adipisicing elit, sed do eiusmod tempor incididunt ut laboremagna aliqua.</p>
+                    <button class="group-hover:bg-white group-hover:text-red-500 p-2 rounded-sm border-gray-400 border">Read More</button>
+                </div>
+    
+                <div class="flex flex-col items-center justify-center p-10 gap-6 group hover:bg-red-500 text-center shadow-[0_0_20px_rgba(0,0,0,0.2)] rounded-sm">
+                    <i class="fa-solid fa-car-side bg-gray-300 rounded-full p-4 group-hover:bg-white"></i>
+                    <h3 class="group-hover:text-white">find what you want</h3>
+                    <p class="group-hover:text-white">Lorem ipsum dolor sit amet, consecte adipisicing elit, sed do eiusmod tempor incididunt ut laboremagna aliqua.</p>
+                    <button class="group-hover:bg-white group-hover:text-red-500 p-2 rounded-sm border-gray-400 border">Read More</button>
+                </div>    
+    </div>
+    </div>
+    </div>
+    <!-- =====================
+    Explore
+    ======================= -->
+    <div class="bg-gray-100 mt-40 pb-32">
+     <div class="w-9/10 m-auto">
+        <div class="flex flex-col justify-center gap-7 items-center">
+            <h1 class="text-gray-600 text-4xl font-bold  mt-28">explore</h1>
+            <p class="text-gray-500 mb-20">Explore New place, food, culture around the world and many more</p>
+        </div>
+
+        <div class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+            <!-- 1 -->
+            <div class="rounded-md border-1 border-gray-300 bg-white relative group hover:shadow-md hover:shadow-gray-400">
+                <div class="">
+                    <img src="../assect/images/explore/e1.jpg" alt="" class="w-full">
+                    <div class="hidden absolute top-[230px] left-0 w-full px-4 group-hover:flex group-hover:justify-between">
+                        <button class="bg-red-500 text-white rounded-sm p-1">Beast Rated</button>
+                        <div class="text-gray-300 rounded-sm">
+                            <i class="fa-solid fa-screwdriver-wrench bg-gray-800 p-2 rounded-sm"></i>
+                            <i class="fa-solid fa-bookmark bg-gray-800 p-2 rounded-sm"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-5 justify-center p-4">
+                    <h2 class="text-gray-600">tommy helfinger bar</h2>
+                <div class="">
+                    <span class="p-1 bg-blue-400 rounded-sm text-white">5.0</span> <a href=""class="text-gray-400">10 ratings </a>
+                    <span class="text-gray-400">form <span class="text-red-500">5$-300$</span></span>
+                    <span class="text-gray-400">resturant</span>
+                </div>
+                <div class="flex items-center gap-4 justify-center border-b-1 border-gray-300 pb-8">
+                    <img src="../assect/images/clients/c1.png" alt="">
+                    <p class="text-gray-400 text-justify">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incid ut labore et dolore magna aliqua....</p>
+                </div>
+                <div class="flex justify-between">
+                    <button class="text-red-500">close more</button>
+                    <div class="flex items-center gap-3 text-gray-400">
+                        <i class="fa-solid fa-location-dot hover:text-red-600"></i>
+                        <i class="fa-solid fa-download hover:text-red-600"></i>
+                        <i class="fa-solid fa-heart hover:text-red-600"></i>
+                    </div>
+                </div>
+                </div>
+            </div>
+            <!-- 2 -->            
+            <div class="rounded-md border-1 border-gray-300 bg-white relative group hover:shadow-md hover:shadow-gray-400">
+                <div class="">
+                    <img src="../assect/images/explore/e3.jpg" alt="" class="w-full">
+                    <div class="hidden absolute top-[230px] left-0 w-full px-4 group-hover:flex group-hover:justify-between">
+                        <button class="bg-red-500 text-white rounded-sm p-1">Beast Rated</button>
+                        <div class="text-gray-300 rounded-sm">
+                            <i class="fa-solid fa-screwdriver-wrench bg-gray-800 p-2 rounded-sm"></i>
+                            <i class="fa-solid fa-bookmark bg-gray-800 p-2 rounded-sm"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-5 justify-center p-4">
+                    <h2 class="text-gray-600">tommy helfinger bar</h2>
+                <div class="">
+                    <span class="p-1 bg-yellow-300 rounded-sm text-white">5.0</span> <a href=""class="text-gray-400">10 ratings </a>
+                    <span class="text-gray-400">form <span class="text-red-500">5$-300$</span></span>
+                    <span class="text-gray-400">resturant</span>
+                </div>
+                <div class="flex items-center gap-4 justify-center border-b-1 border-gray-300 pb-8">
+                    <img src="../assect/images/clients/c3.png" alt="">
+                    <p class="text-gray-400 text-justify">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incid ut labore et dolore magna aliqua....</p>
+                </div>
+                <div class="flex justify-between">
+                    <button class="text-yellow-500">close more</button>
+                    <div class="flex items-center gap-3 text-gray-400">
+                        <i class="fa-solid fa-location-dot hover:text-red-600"></i>
+                        <i class="fa-solid fa-download hover:text-red-600"></i>
+                        <i class="fa-solid fa-heart hover:text-red-600"></i>
+                    </div>
+                </div>
+                </div>
+            </div>
+            <!-- 3 -->
+            <div class="rounded-md border-1 border-gray-300 bg-white relative group hover:shadow-md hover:shadow-gray-400">
+                <div class="">
+                    <img src="../assect/images/explore/e3.jpg" alt="" class="w-full">
+                    <div class="hidden absolute top-[230px] left-0 w-full px-4 group-hover:flex group-hover:justify-between">
+                        <button class="bg-red-500 text-white rounded-sm p-1">Beast Rated</button>
+                        <div class="text-gray-300 rounded-sm">
+                            <i class="fa-solid fa-screwdriver-wrench bg-gray-800 p-2 rounded-sm"></i>
+                            <i class="fa-solid fa-bookmark bg-gray-800 p-2 rounded-sm"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-5 justify-center p-4">
+                    <h2 class="text-gray-600">tommy helfinger bar</h2>
+                <div class="">
+                    <span class="p-1 bg-green-400 rounded-sm text-white">5.0</span> <a href=""class="text-gray-400">10 ratings </a>
+                    <span class="text-gray-400">form <span class="text-red-500">5$-300$</span></span>
+                    <span class="text-gray-400">resturant</span>
+                </div>
+                <div class="flex items-center gap-4 justify-center border-b-1 border-gray-300 pb-8">
+                    <img src="../assect/images/clients/c2.png" alt="">
+                    <p class="text-gray-400 text-justify">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incid ut labore et dolore magna aliqua....</p>
+                </div>
+                <div class="flex justify-between">
+                    <button class="text-green-400">close more</button>
+                    <div class="flex items-center gap-3 text-gray-400">
+                        <i class="fa-solid fa-location-dot hover:text-red-600"></i>
+                        <i class="fa-solid fa-download hover:text-red-600"></i>
+                        <i class="fa-solid fa-heart hover:text-red-600"></i>
+                    </div>
+                </div>
+                </div>
+            </div>
+            <!-- next row -->
+             <!-- 1 -->
+            <div class="rounded-md border-1 border-gray-300 bg-white relative group hover:shadow-md hover:shadow-gray-400">
+                <div class="">
+                    <img src="../assect/images/explore/e4.jpg" alt="" class="w-full">
+                    <div class="hidden absolute top-[230px] left-0 w-full px-4 group-hover:flex group-hover:justify-between">
+                        <button class="bg-red-500 text-white rounded-sm p-1">Beast Rated</button>
+                        <div class="text-gray-300 rounded-sm">
+                            <i class="fa-solid fa-screwdriver-wrench bg-gray-800 p-2 rounded-sm"></i>
+                            <i class="fa-solid fa-bookmark bg-gray-800 p-2 rounded-sm"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-5 justify-center p-4">
+                    <h2 class="text-gray-600">tommy helfinger bar</h2>
+                <div class="">
+                    <span class="p-1 bg-purple-400 rounded-sm text-white">5.0</span> <a href=""class="text-gray-400">10 ratings </a>
+                    <span class="text-gray-400">form <span class="text-red-500">5$-300$</span></span>
+                    <span class="text-gray-400">resturant</span>
+                </div>
+                <div class="flex items-center gap-4 justify-center border-b-1 border-gray-300 pb-8">
+                    <img src="../assect/images/clients/c4.png" alt="">
+                    <p class="text-gray-400 text-justify">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incid ut labore et dolore magna aliqua....</p>
+                </div>
+                <div class="flex justify-between">
+                    <button class="text-purple-400">close more</button>
+                    <div class="flex items-center gap-3 text-gray-400">
+                        <i class="fa-solid fa-location-dot hover:text-red-600"></i>
+                        <i class="fa-solid fa-download hover:text-red-600"></i>
+                        <i class="fa-solid fa-heart hover:text-red-600"></i>
+                    </div>
+                </div>
+                </div>
+            </div>
+            <!-- 2 -->
+            <div class="rounded-md border-1 border-gray-300 bg-white relative group hover:shadow-md hover:shadow-gray-400">
+                <div class="">
+                    <img src="../assect/images/explore/e5.jpg" alt="" class="w-full">
+                    <div class="hidden absolute top-[230px] left-0 w-full px-4 group-hover:flex group-hover:justify-between">
+                        <button class="bg-red-500 text-white rounded-sm p-1">Beast Rated</button>
+                        <div class="text-gray-300 rounded-sm">
+                            <i class="fa-solid fa-screwdriver-wrench bg-gray-800 p-2 rounded-sm"></i>
+                            <i class="fa-solid fa-bookmark bg-gray-800 p-2 rounded-sm"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-5 justify-center p-4">
+                    <h2 class="text-gray-600">tommy helfinger bar</h2>
+                <div class="">
+                    <span class="p-1 bg-green-400 rounded-sm text-white">5.0</span> <a href=""class="text-gray-400">10 ratings </a>
+                    <span class="text-gray-400">form <span class="text-red-500">5$-300$</span></span>
+                    <span class="text-gray-400">resturant</span>
+                </div>
+                <div class="flex items-center gap-4 justify-center border-b-1 border-gray-300 pb-8">
+                    <img src="../assect/images/clients/c1.png" alt="">
+                    <p class="text-gray-400 text-justify">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incid ut labore et dolore magna aliqua....</p>
+                </div>
+                <div class="flex justify-between">
+                    <button class="text-green-400">close more</button>
+                    <div class="flex items-center gap-3 text-gray-400">
+                        <i class="fa-solid fa-location-dot hover:text-red-600"></i>
+                        <i class="fa-solid fa-download hover:text-red-600"></i>
+                        <i class="fa-solid fa-heart hover:text-red-600"></i>
+                    </div>
+                </div>
+                </div>
+            </div>
+            <!-- 3 -->
+            <div class="rounded-md border-1 border-gray-300 bg-white relative group hover:shadow-md hover:shadow-gray-400">
+                <div class="">
+                    <img src="../assect/images/explore/e6.jpg" alt="" class="w-full">
+                    <div class="hidden absolute top-[230px] left-0 w-full px-4 group-hover:flex group-hover:justify-between">
+                        <button class="bg-red-500 text-white rounded-sm p-1">Beast Rated</button>
+                        <div class="text-gray-300 rounded-sm">
+                            <i class="fa-solid fa-screwdriver-wrench bg-gray-800 p-2 rounded-sm"></i>
+                            <i class="fa-solid fa-bookmark bg-gray-800 p-2 rounded-sm"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-5 justify-center p-4">
+                    <h2 class="text-gray-600">tommy helfinger bar</h2>
+                <div class="">
+                    <span class="p-1 bg-orange-400 rounded-sm text-white">5.0</span> <a href=""class="text-gray-400">10 ratings </a>
+                    <span class="text-gray-400">form <span class="text-red-500">5$-300$</span></span>
+                    <span class="text-gray-400">resturant</span>
+                </div>
+                <div class="flex items-center gap-4 justify-center border-b-1 border-gray-300 pb-8">
+                    <img src="../assect/images/clients/c3.png" alt="">
+                    <p class="text-gray-400 text-justify">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incid ut labore et dolore magna aliqua....</p>
+                </div>
+                <div class="flex justify-between">
+                    <button class="text-orange-400">close more</button>
+                    <div class="flex items-center gap-3 text-gray-400">
+                        <i class="fa-solid fa-location-dot hover:text-red-600"></i>
+                        <i class="fa-solid fa-download hover:text-red-600"></i>
+                        <i class="fa-solid fa-heart hover:text-red-600"></i>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+        </div>
+     </div>
+    </div>
+
+    <!-- =====================
+    Clients
+    ======================= -->
+    <div class="my-10">
+        <div class="flex flex-col justify-center gap-7 items-center my-10">
+            <h1 class="text-gray-600 text-4xl font-bold">clients reviews</h1>
+            <p class="text-gray-500 text-lg">What our client say about us</p>
+        </div>
+
+        <div class="swiper mySwiper h-auto">
+            <div class="swiper-wrapper m-4 grid sm:grid-cols-1 md:grid-cols-2">
+                <!-- 1 -->
+              <div class="swiper-slide p-8 m-5 shadow-gray-400 shadow-[0_0_10px_rgba(0,0,0,0.3)] flex items-center w-full max-w-screen-xl mx-auto">
+                <div class="flex flex-col gap-4">
+                    <div class="flex gap-4 items-center">
+                        <div class="">
+                            <img src="../assect/images/clients/c1.png" alt="">
+                        </div>
+                        <div class="">
+                            <h2>Tom Leaker</h2>
+                            <p>London,Uk</p>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">quam eos, beatae quia inventore aliquam, error recusandae suscipit dolore cum cumque facere quis perferendis molestias porro.</p>
+                </div>
+              </div>
+              <!-- 2 -->
+              <div class="swiper-slide p-8 m-5 shadow-gray-400 shadow-[0_0_10px_rgba(0,0,0,0.3)] flex items-center w-full max-w-screen-xl mx-auto">
+                <div class="flex flex-col gap-4">
+                    <div class="flex gap-4 items-center">
+                        <div class="">
+                            <img src="../assect/images/clients/c2.png" alt="">
+                        </div>
+                        <div class="">
+                            <h2>Tom Leaker</h2>
+                            <p>London,Uk</p>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">quam eos, beatae quia inventore aliquam, error recusandae suscipit dolore cum cumque facere quis perferendis molestias porro.</p>
+                </div>
+              </div>
+              <!-- 3 -->
+              <div class="swiper-slide p-8 m-5 shadow-gray-400 shadow-[0_0_10px_rgba(0,0,0,0.3)] flex items-center w-full max-w-screen-xl mx-auto">
+                <div class="flex flex-col gap-4">
+                    <div class="flex gap-4 items-center">
+                        <div class="">
+                            <img src="../assect/images/clients/c3.png" alt="">
+                        </div>
+                        <div class="">
+                            <h2>Tom Leaker</h2>
+                            <p>London,Uk</p>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">quam eos, beatae quia inventore aliquam, error recusandae suscipit dolore cum cumque facere quis perferendis molestias porro.</p>
+                </div>
+              </div>
+              <!-- 4 -->
+              <div class="swiper-slide p-8 m-5 shadow-gray-400 shadow-[0_0_10px_rgba(0,0,0,0.3)] flex items-center w-full max-w-screen-xl mx-auto">
+                <div class="flex flex-col gap-4">
+                    <div class="flex gap-4 items-center">
+                        <div class="">
+                            <img src="../assect/images/clients/c1.png" alt="">
+                        </div>
+                        <div class="">
+                            <h2>Tom Leaker</h2>
+                            <p>London,Uk</p>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">quam eos, beatae quia inventore aliquam, error recusandae suscipit dolore cum cumque facere quis perferendis molestias porro.</p>
+                </div>
+              </div>
+              <!-- 5 -->
+              <div class="swiper-slide p-8 m-5 shadow-gray-400 shadow-[0_0_10px_rgba(0,0,0,0.3)] flex items-center w-full max-w-screen-xl mx-auto">
+                <div class="flex flex-col gap-4">
+                    <div class="flex gap-4 items-center">
+                        <div class="">
+                            <img src="../assect/images/clients/c2.png" alt="">
+                        </div>
+                        <div class="">
+                            <h2>Tom Leaker</h2>
+                            <p>London,Uk</p>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">quam eos, beatae quia inventore aliquam, error recusandae suscipit dolore cum cumque facere quis perferendis molestias porro.</p>
+                </div>
+              </div>
+              <!-- 6 -->
+              <div class="swiper-slide p-8 m-5 shadow-gray-400 shadow-[0_0_10px_rgba(0,0,0,0.3)] flex items-center w-full max-w-screen-xl mx-auto">
+                <div class="flex flex-col gap-4">
+                    <div class="flex gap-4 items-center">
+                        <div class="">
+                            <img src="../assect/images/clients/c1.png" alt="">
+                        </div>
+                        <div class="">
+                            <h2>Tom Leaker</h2>
+                            <p>London,Uk</p>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">quam eos, beatae quia inventore aliquam, error recusandae suscipit dolore cum cumque facere quis perferendis molestias porro.</p>
+                </div>
+              </div>
+              <!-- 7 -->
+              <div class="swiper-slide p-8 m-5 shadow-gray-400 shadow-[0_0_10px_rgba(0,0,0,0.3)] flex items-center w-full max-w-screen-xl mx-auto">
+                <div class="flex flex-col gap-4">
+                    <div class="flex gap-4 items-center">
+                        <div class="">
+                            <img src="../assect/images/clients/c2.png" alt="">
+                        </div>
+                        <div class="">
+                            <h2>Tom Leaker</h2>
+                            <p>London,Uk</p>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">quam eos, beatae quia inventore aliquam, error recusandae suscipit dolore cum cumque facere quis perferendis molestias porro.</p>
+                </div>
+              </div>
+              <!-- 8 -->
+              <div class="swiper-slide p-8 m-5 shadow-gray-400 shadow-[0_0_10px_rgba(0,0,0,0.3)] flex items-center w-full max-w-screen-xl mx-auto">
+                <div class="flex flex-col gap-4">
+                    <div class="flex gap-4 items-center">
+                        <div class="">
+                            <img src="../assect/images/clients/c1.png" alt="">
+                        </div>
+                        <div class="">
+                            <h2>Tom Leaker</h2>
+                            <p>London,Uk</p>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">quam eos, beatae quia inventore aliquam, error recusandae suscipit dolore cum cumque facere quis perferendis molestias porro.</p>
+                </div>
+              </div>
+              <!-- 9 -->
+              <div class="swiper-slide p-8 m-5 shadow-gray-400 shadow-[0_0_10px_rgba(0,0,0,0.3)] flex items-center w-full max-w-screen-xl mx-auto">
+                <div class="flex flex-col gap-4">
+                    <div class="flex gap-4 items-center">
+                        <div class="">
+                            <img src="../assect/images/clients/c3.png" alt="">
+                        </div>
+                        <div class="">
+                            <h2>Tom Leaker</h2>
+                            <p>London,Uk</p>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">quam eos, beatae quia inventore aliquam, error recusandae suscipit dolore cum cumque facere quis perferendis molestias porro.</p>
+                </div>
+              </div>
+              <!-- 10 -->
+              <div class="swiper-slide p-8 m-5 shadow-gray-400 shadow-[0_0_10px_rgba(0,0,0,0.3)] flex items-center w-full max-w-screen-xl mx-auto">
+                <div class="flex flex-col gap-4">
+                    <div class="flex gap-4 items-center">
+                        <div class="">
+                            <img src="../assect/images/clients/c2.png" alt="">
+                        </div>
+                        <div class="">
+                            <h2>Tom Leaker</h2>
+                            <p>London,Uk</p>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                            <i class="fa-solid fa-star text-yellow-300"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">quam eos, beatae quia inventore aliquam, error recusandae suscipit dolore cum cumque facere quis perferendis molestias porro.</p>
+                </div>
+              </div>
+            </div>
+        </div>
+    </div>
+    <!-- =====================
+    Counter
+    ======================= -->
+    <div class="bg-[url(../assect/images/counter/counter-banner.jpg)] py-10 my-16 bg-center bg-cover text-center">
+      <div class="w-9/10 grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-4 justify-center text-3xl text-white items-center gap-8 py-16">
+        <div class="text-center">
+            <div class="counter font-bold" data-start="0" data-end="900">500+</div>
+            <p>listings</p>
+        </div>
+        <div class="">
+            <div class="counter font-bold" data-start="100" data-end="1200">40+</div>
+            <p>listing categories</p>
+        </div>
+        <div class="">
+            <div class="counter font-bold" data-start="50" data-end="300">800+</div>
+            <p>visitors</p>
+        </div>
+        <div class="">
+            <div class="counter font-bold" data-start="200" data-end="500">700+</div>
+            <p>happy clients</p>
+        </div>
+      </div>
+    </div>
+     <!-- =====================
+    news and articles
+    ======================= -->
+    <div class="">
+        <div class="w-9/10 mx-auto my-28">
+            <div class="text-gray-400 text-center my-16">
+                <h2 class="text-gray-600 text-2xl mb-4 uppercase font-bold">news and articles</h2>
+                <p class="text-gray-400 text-1xl">Always upto date with our latest News and Articles</p>
+            </div>
+            <div class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 1 -->
+                <div class="shadow-sm shadow-gray-400 group hover:shadow-2xl">
+                    <div class="">
+                        <img src="../assect/images/blog/b1.jpg" alt="" class="w-full">
+                    </div>
+                    <div class="p-6 flex flex-col items-center text-gray-400 gap-3">
+                        <h5 class="group-hover:text-red-500 text-[20px] font-bold text-gray-600 ">how to find your decired place more quickly</h5>
+                        <div class="w-full flex font-bold">
+                            <p class="flex justify-between gap-4"><span class="text-gray-400 ">posted by</span> <span class=" border-gray-400 border-r pr-5 text-black">Adamin</span> <span> march 2018</span></p>
+                        </div>
+                        <div class="text-justify">
+                            <p>Lorem ipsum dolor sit amet, consectetur de adipisicing elit, sed do eiusmod tempore incididunt ut labore et dolore magna.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 2 -->
+                <div class="shadow-sm shadow-gray-400 group hover:shadow-2xl">
+                    <div class="">
+                        <img src="../assect/images/blog/b2.jpg" alt="" class="w-full">
+                    </div>
+                    <div class="p-6 flex flex-col items-center text-gray-400 gap-3">
+                        <h5 class="group-hover:text-red-500 text-[20px] font-bold text-gray-600 ">how to find your decired place more quickly</h5>
+                        <div class="w-full flex font-bold">
+                            <p class="flex justify-between gap-4"><span class="text-gray-400 ">posted by</span> <span class=" border-gray-400 border-r pr-5 text-black">Adamin</span> <span> march 2018</span></p>
+                        </div>
+                        <div class="text-justify">
+                            <p>Lorem ipsum dolor sit amet, consectetur de adipisicing elit, sed do eiusmod tempore incididunt ut labore et dolore magna.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 3 -->
+                <div class="shadow-sm shadow-gray-400 group hover:shadow-2xl">
+                    <div class="">
+                        <img src="../assect/images/blog/b3.jpg" alt="" class="w-full">
+                    </div>
+                    <div class="p-6 flex flex-col items-center text-gray-400 gap-3">
+                        <h5 class="group-hover:text-red-500 text-[20px] font-bold text-gray-600 ">how to find your decired place more quickly</h5>
+                        <div class="w-full flex font-bold">
+                            <p class="flex justify-between gap-4"><span class="text-gray-400 ">posted by</span> <span class=" border-gray-400 border-r pr-5 text-black">Adamin</span> <span> march 2018</span></p>
+                        </div>
+                        <div class="text-justify">
+                            <p>Lorem ipsum dolor sit amet, consectetur de adipisicing elit, sed do eiusmod tempore incididunt ut labore et dolore magna.</p>
+                        </div>
+                    </div>
+                </div>
+                <!--  -->
+            </div>
+        </div>
+    </div>
+    <!-- =====================
+    users's info
+    ======================= -->
+    <div class="bg-gray-100">
+        <div class="w-9/10 mx-auto flex flex-col items-center py-30 gap-8 text-center">
+            <h1 class="font-bold capitalize text-[25px] text-gray-600">do you want to add your business listing with us?</h1>
+            <p class="text-[18px] font-bold text-gray-500 text">Listrace offer you to list your business with us and we very much able to promote your Business.</p>
+            <div class="flex shadow-gray-500 w-3/5 justify-between  shadow-sm transition-shadow duration-500 ease-in-out hover:shadow-[0_20px_30px_-10px_rgba(0,0,0,0.3)]"> 
+
+                    <div class="w-3/5 text-left pl-4 py-4">
+                        <form action="">
+                            <input type="email" placeholder="inter your email here" class="outline-0 text-xl">
+                        </form>
+                    </div>
+
+                    <div class="w-1/5 bg-red-400 text-white flex items-center justify-center">Creat Acount</div>
+            </div>
+        </div>
+    </div>
+    <!-- =====================
+    fotter
+    ======================= -->
+    <div class="">
+        <div class="sm:grid sm:grid-cols-1 md:grid-cols-1 lg:grid-cols-2 gap-6 w-9/10 mx-auto flex justify-between border-b py-7 border-gray-200">
+
+            <div class="w-3/9 text-3xl font-bold"><p>List<span class="text-red-500">Race</span></p></div>
+
+            <div class="flex">
+                <ul class="flex justify-between text-xl gap-12">
+                    <li class="capitalize hover:text-red-500 ">How it works</li>
+                    <li class="capitalize hover:text-red-500 ">explore</li>
+                    <li class="capitalize hover:text-red-500 ">review</li>
+                    <li class="capitalize hover:text-red-500 ">blog</li>
+                    <li class="capitalize hover:text-red-500 ">my account</li>
+                </ul> 
+            </div>
+
+        </div>
+        
+        <div class="w-9/10 mx-auto">
+            <div class="sm:grid sm:grid-cols-1 md:grid-cols-1 lg:grid-cols-2 gap-6 my-5 flex justify-between text-gray-400 items-center">
+
+                <div class="flex items-center">
+                    <a href="" class="text-gray-400 ">©copyright. designed and developed by themesine</a>
+                </div>
+
+                <div class="flex gap-7 items-center">
+                    <div class="">
+                        <i class="fa-solid fa-phone hover:text-red-500"></i>
+                        <i class="hover:text-red-500">+1 (222) 777 8888</i>
+                    </div>
+                    <div class="group"><i class="fa-solid fa-phone group-hover:text-white group-hover:bg-red-400 p-3 bg-gray-200 rounded-full"></i></div>
+                    <div class="group"><i class="fa-brands fa-twitter group-hover:text-white group-hover:bg-red-400 p-3 bg-gray-200 rounded-full"></i></div>
+                    <div class="group"><i class="fa-brands fa-linkedin-in group-hover:text-white group-hover:bg-red-400 p-3 bg-gray-200 rounded-full"></i></div>
+                    <div class="group"><i class="fa-brands fa-google-plus-g group-hover:text-white group-hover:bg-red-400 p-3 bg-gray-200 rounded-full"></i></div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+
+    <!-- scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      loop: true,
+      spaceBetween: 20,
+      centeredSlides: true,
+      autoplay: {
+        delay: 3000,
+      },
+      breakpoints: {
+        // موبایل: فقط 1 آیتم کامل
+        0: {
+          slidesPerView: 1.20,
+        },
+    
+        768: {
+          slidesPerView: 2.5,
+        },
+    
+        1024: {
+          slidesPerView: 3.50,
+        },
+      },
+    });
+// counter
+    const counters = document.querySelectorAll('.counter');
+
+    const animateCounter = (el, start, end, duration) => {
+        let startTime = null;
+
+        function updateCounter(currentTime) {
+            if (!startTime) startTime = currentTime;
+            const progress = currentTime - startTime;
+            const value = Math.min(
+                Math.floor(start + (progress / duration) * (end - start)),
+                end
+            );
+            el.textContent = value;
+            if (value < end) {
+                requestAnimationFrame(updateCounter);
+            }
+        }
+
+        requestAnimationFrame(updateCounter);
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const el = entry.target;
+                const start = parseInt(el.getAttribute('data-start'));
+                const end = parseInt(el.getAttribute('data-end'));
+                animateCounter(el, start, end, 3000);
+                observer.unobserve(el); // فقط یک بار انجام شود
+            }
+        });
+    });
+
+    counters.forEach(counter => {
+        observer.observe(counter);
+    });
+
+
+  </script>
+  
+  
+  
+            
+  <!-- /* test change */ -->
+</body>
+</html>
